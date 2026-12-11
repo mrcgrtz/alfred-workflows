@@ -1,6 +1,15 @@
 # My Alfred workflows
 
-These are some personal Alfred workflows I use on a regular basis.
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> The workflows were built for Alfred 2 in 2014 and rely on services that
+> have since been discontinued (HipChat, Skype, Tweetbot, Google+). They are
+> kept here for reference only and will most likely not work anymore.
+>
+> Looking for a maintained workflow? See
+> [alfred-http](https://github.com/mrcgrtz/alfred-http).
+
+These are some personal Alfred workflows I used on a regular basis.
 
 ## List of workflows
 
